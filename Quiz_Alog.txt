@@ -1,0 +1,11 @@
+1] START.
+2] Display "Maths Quiz Game".
+3] Store a "Random_number" in num_1 and num_2.
+4] Store a "Random_Operater" in "main_operater"
+5] Display the 10 "Random_equations"(one after another) with the loop and take the "Answer_input" from the user.
+6] Check the "Answer_input" of the user.
+7] if True: ask next "Random_equation" and add it to the Right_count, else: ask the same "Random_equation" again
+   and Add it to the "Worng_count".
+8] Display "Nice Work!" after the Quiz
+9] Display "Worng_count" and "Total_time" taken at the end of the program.
+10] STOP.
